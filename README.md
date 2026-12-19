@@ -6,19 +6,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Fullstack+Developer+in+Training;Angular+%26+TypeScript;Frontend+%E2%9C%94+%E2%86%92+Backend+%F0%9F%9A%80" alt="Typing animation" />
 </p>
 
-<img src="assets/avatar.webp" alt="Onur Onanmis" width="230" align="right" />
-
 ### 🇩🇪 Über mich
 - 🎓 Weiterbildung zum **Fullstack Developer** bei der Developer Akademie
-- ✅ Frontend-Teil abgeschlossen, Abschlussprojekt **Join** fertig
+- 🏁 Frontend-Teil fast abgeschlossen – Abschlussprojekt **Join** steht vor der Abgabe
 - 🚀 Als Nächstes: **Backend** mit Python, Django & Flask
 
 ### 🇬🇧 About me
 - 🎓 Training to become a **Fullstack Developer** at Developer Akademie
-- ✅ Frontend part completed, final project **Join** done
+- 🏁 Frontend part almost completed – final project **Join** is about to be submitted
 - 🚀 Up next: **Backend** with Python, Django & Flask
-
-<br clear="right" />
 
 ## 🛠️ Skills
 
