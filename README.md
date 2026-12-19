@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=200&section=header&text=Onur%20Onanmis&fontSize=60&fontColor=ffffff&desc=Fullstack%20Developer&descAlignY=72&animation=fadeIn" alt="Onur Onanmis banner" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Fullstack+Developer+in+Training;Angular+%26+TypeScript;Frontend+%E2%9C%94+%E2%86%92+Backend+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+ich+bin+Onur+%F0%9F%91%8B;Hey%2C+I'm+Onur+%F0%9F%91%8B;Fullstack+Developer+in+Training;HTML+%C2%B7+CSS+%C2%B7+SCSS;JavaScript+%C2%B7+TypeScript;Angular;Supabase+%C2%B7+Firebase;Git+%C2%B7+GitHub+%C2%B7+Vite;Frontend+%E2%86%92+Backend+%F0%9F%9A%80" alt="Typing animation" />
 </p>
 
 ### 🇩🇪 Über mich
